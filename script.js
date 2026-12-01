@@ -42,7 +42,7 @@ function hitungEstimasi() {
 let jumlahLink = 1;
 
 // Fungsi Menambah Input Link Referensi Baru
-function tambahanInputLink() {
+function tambahInputLink() {
     jumlahLink++;
 
     // 1. ambil elemen wadah penampung 
@@ -66,7 +66,7 @@ function tambahanInputLink() {
 }
 
 // Fungsi Menghapus Baris Inputan Tertentu
-function hapusInputlink(rowId) {
+function hapusInputLink(rowId) {
     let barisTarget = document.getElementById(rowId);
     if (barisTarget) {
         barisTarget.remove();
